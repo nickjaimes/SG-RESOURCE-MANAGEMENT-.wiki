@@ -28,3 +28,20 @@ Designed by: Nicolas E. Santiago • Powered by ChatGPT
      (Strategy & policy engine)
                  ↑
        🛡 SG RESOURCE GUARDIAN
+
+(Thermal + Power + QNSF Orchestration Layer)
+┌─────────┬─────────────┬────────────┐
+│ 🌡 Thermal │ ⚡ Power │ 🧬 QNSF     │
+└─────────┴─────────────┴────────────┘
+
+### Modes Table
+| Mode | Action | Example |
+|------|--------|---------|
+| 🟢 Normal | Balanced operation | Datacenter |
+| 🟡 Preventive Alert | Early mitigation | Pre-cooling |
+| 🔴 Emergency | Max cooling + power shed | Overheat detected |
+| ⚫ Shutdown | TRINITY emergency invocation | Safety mode |
+
+### Footer Message
+> *“When heat, power, and memory converge, intelligence becomes protection.”*  
+© 2025 Safeway Guardian – Saitama, Japan
